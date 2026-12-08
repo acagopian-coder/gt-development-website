@@ -74,12 +74,46 @@ collections:
                   - {label: "Description", name: "description", widget: "text", hint: "To add a link, use: [Link Text](https://url.com)"}
 
           - label: "Projects"
+            name: "portfolio"
+            widget: "object"
+            fields:
+              - {label: "Eyebrow", name: "eyebrow", widget: "string"}
+              - {label: "Headline", name: "headline", widget: "string"}
+              - label: "Projects"
+                name: "items"
+                widget: "list"
+                fields:
+                  - {label: "Name", name: "name", widget: "string"}
+                  - {label: "Location", name: "location", widget: "string"}
+                  - {label: "Status", name: "status", widget: "string"}
+                  - label: "Key specs"
+                    name: "specs"
+                    widget: "list"
+                    field: {label: "Spec", name: "spec", widget: "string"}
+                  - {label: "Description", name: "description", widget: "text"}
+                  - {label: "Caption", name: "caption", widget: "string", required: false}
+                  - label: "Cover image"
+                    name: "cover"
+                    widget: "object"
+                    fields:
+                      - {label: "Image", name: "src", widget: "image"}
+                      - {label: "Alt text", name: "alt", widget: "string"}
+                      - {label: "Width", name: "width", widget: "number", required: false}
+                      - {label: "Height", name: "height", widget: "number", required: false}
+                  - label: "Gallery"
+                    name: "gallery"
+                    widget: "list"
+                    fields:
+                      - {label: "Image", name: "src", widget: "image"}
+                      - {label: "Alt text", name: "alt", widget: "string"}
+
+          - label: "Where We're Building"
             name: "projects"
             widget: "object"
             fields:
               - {label: "Eyebrow", name: "eyebrow", widget: "string"}
               - {label: "Headline", name: "headline", widget: "string"}
-              - label: "Project Locations"
+              - label: "Locations"
                 name: "items"
                 widget: "list"
                 fields:

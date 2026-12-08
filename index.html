@@ -206,6 +206,72 @@
   .phase p{font-size:0.85rem;line-height:1.55;color:var(--charcoal-2);}
   .phase p a{color:var(--verde);border-bottom:1px solid var(--verde);}
 
+  .portfolio{padding:7rem 0;border-bottom:1px solid var(--concrete-line);}
+  .project-list{display:flex;flex-direction:column;gap:2.5rem;}
+  .project-card{
+    display:grid;grid-template-columns:1.15fr 0.85fr;
+    border:1px solid var(--concrete-line);background:var(--ivory);
+  }
+  .project-cover{
+    display:block;padding:0;border:0;background:var(--charcoal);
+    cursor:pointer;width:100%;height:100%;
+  }
+  .project-cover img{width:100%;height:100%;object-fit:cover;aspect-ratio:16/10;display:block;}
+  .project-body{padding:2rem 1.8rem 1.6rem;}
+  .project-status{
+    display:inline-block;
+    font-family:'IBM Plex Mono',monospace;font-size:0.66rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--bronze);border:1px solid var(--bronze);padding:.4rem .6rem;
+  }
+  .project-body h3{font-family:'Fraunces',serif;font-size:clamp(1.7rem,2.4vw,2.2rem);font-weight:300;margin:.9rem 0 .4rem;}
+  .project-location{
+    font-family:'IBM Plex Mono',monospace;font-size:0.68rem;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--charcoal-2);margin-bottom:1.1rem;
+  }
+  .project-specs{list-style:none;display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:1.15rem;}
+  .project-specs li{
+    font-family:'IBM Plex Mono',monospace;font-size:0.66rem;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--charcoal-2);border:1px solid var(--concrete-line);padding:.4rem .55rem;
+  }
+  .project-desc{font-size:0.95rem;line-height:1.65;color:var(--charcoal-2);}
+  .project-note{
+    margin-top:.9rem;
+    font-family:'IBM Plex Mono',monospace;font-size:0.68rem;letter-spacing:.06em;text-transform:uppercase;
+    color:var(--bronze);
+  }
+  .project-thumbs{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:.45rem;margin-top:1.25rem;}
+  .project-thumbs button{
+    display:block;width:100%;padding:0;border:0;background:var(--charcoal);cursor:pointer;
+  }
+  .project-thumbs img{width:100%;height:84px;object-fit:cover;display:block;}
+  .project-cover:focus-visible,
+  .project-thumbs button:focus-visible{outline:2px solid var(--bronze);outline-offset:3px;}
+
+  #lightbox{
+    width:min(1080px, calc(100vw - 1.5rem));
+    max-height:calc(100vh - 1.5rem);
+    border:none;padding:1rem 1rem 1.25rem;
+    background:var(--charcoal);color:var(--ivory);
+  }
+  #lightbox::backdrop{background:rgba(20,18,14,0.78);}
+  #lightbox img{width:100%;max-height:calc(100vh - 10rem);object-fit:contain;display:block;background:#111;}
+  .lb-top,.lb-nav{display:flex;align-items:center;justify-content:space-between;gap:.75rem;}
+  .lb-top{margin-bottom:.75rem;}
+  .lb-nav{margin-top:.75rem;}
+  .lb-count,.lb-caption{
+    font-family:'IBM Plex Mono',monospace;font-size:0.68rem;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--concrete);
+  }
+  .lb-caption{margin-top:.7rem;color:var(--ivory);letter-spacing:.04em;text-transform:none;font-family:'Inter',sans-serif;font-size:0.9rem;line-height:1.45;}
+  .lb-btn{
+    min-width:44px;min-height:44px;padding:0 .9rem;
+    border:1px solid rgba(244,241,232,0.45);background:transparent;color:var(--ivory);
+    font-family:'IBM Plex Mono',monospace;font-size:0.68rem;letter-spacing:.08em;text-transform:uppercase;
+    cursor:pointer;
+  }
+  .lb-btn:hover{border-color:var(--bronze-bright);color:var(--bronze-bright);}
+  .lb-btn:focus-visible{outline:2px solid var(--bronze-bright);outline-offset:3px;}
+
   .explore{padding:7rem 0;}
   .explore-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5px;margin-top:3rem;background:var(--concrete-line);}
   .explore-card{position:relative;height:340px;overflow:hidden;background:var(--charcoal);display:flex;align-items:flex-end;padding:2rem;}
@@ -331,6 +397,8 @@
     .vision-grid{grid-template-columns:1fr;gap:2rem;}
     .phase-row{grid-template-columns:1fr 1fr;}
     .phase{border-right:none;border-bottom:1px solid var(--concrete-line);padding-bottom:1.5rem;}
+    .project-card{grid-template-columns:1fr;}
+    .project-thumbs{grid-template-columns:repeat(2,1fr);}
     .explore-grid{grid-template-columns:1fr;}
     .partners-grid{grid-template-columns:1fr 1fr;}
     .aud-grid{grid-template-columns:1fr;}
@@ -411,7 +479,17 @@
   </div>
 </section>
 
-<section class="explore" id="projects">
+<section class="portfolio" id="projects">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow" id="portfolioEyebrow">Projects</p>
+      <h2 id="portfolioHeadline">Selected projects.</h2>
+    </div>
+    <div class="project-list" id="projectList"></div>
+  </div>
+</section>
+
+<section class="explore" id="locations">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow" id="projectsEyebrow">Projects</p>
@@ -525,6 +603,19 @@
   </div>
 </section>
 
+<dialog id="lightbox" aria-labelledby="lbCaption">
+  <div class="lb-top">
+    <p class="lb-count" id="lbCount"></p>
+    <button type="button" class="lb-btn" id="lbClose">Close</button>
+  </div>
+  <img id="lbImage" alt="">
+  <p class="lb-caption" id="lbCaption"></p>
+  <div class="lb-nav">
+    <button type="button" class="lb-btn" id="lbPrev">Previous</button>
+    <button type="button" class="lb-btn" id="lbNext">Next</button>
+  </div>
+</dialog>
+
 <script>
   // Scroll behavior for header
   const header = document.getElementById('siteHeader');
@@ -538,6 +629,59 @@
     if (!str) return '';
     return str.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
   }
+
+  function esc(str) {
+    return String(str ?? '').replace(/[&<>"']/g, ch => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    }[ch]));
+  }
+
+  const projectGalleries = [];
+  const lightbox = document.getElementById('lightbox');
+  const lbImage = document.getElementById('lbImage');
+  const lbCaption = document.getElementById('lbCaption');
+  const lbCount = document.getElementById('lbCount');
+  let lbProject = 0;
+  let lbIndex = 0;
+
+  function showSlide(projectIndex, slideIndex) {
+    const gallery = projectGalleries[projectIndex];
+    if (!gallery || !gallery.slides.length) return;
+    const count = gallery.slides.length;
+    lbProject = projectIndex;
+    lbIndex = (slideIndex + count) % count;
+    const slide = gallery.slides[lbIndex];
+    lbImage.src = slide.src;
+    lbImage.alt = slide.alt;
+    lbCaption.textContent = gallery.note ? `${slide.alt}. ${gallery.note}` : slide.alt;
+    lbCount.textContent = `${lbIndex + 1} / ${count}`;
+  }
+
+  function openLightbox(projectIndex, slideIndex) {
+    showSlide(projectIndex, slideIndex);
+    if (!lightbox.open) lightbox.showModal();
+    document.getElementById('lbClose').focus();
+  }
+
+  document.getElementById('lbClose').addEventListener('click', () => lightbox.close());
+  document.getElementById('lbPrev').addEventListener('click', () => showSlide(lbProject, lbIndex - 1));
+  document.getElementById('lbNext').addEventListener('click', () => showSlide(lbProject, lbIndex + 1));
+  document.addEventListener('keydown', (event) => {
+    if (!lightbox.open) return;
+    if (event.key === 'ArrowLeft') { event.preventDefault(); showSlide(lbProject, lbIndex - 1); }
+    if (event.key === 'ArrowRight') { event.preventDefault(); showSlide(lbProject, lbIndex + 1); }
+  });
+  let touchX = null;
+  lightbox.addEventListener('touchstart', (event) => {
+    touchX = event.changedTouches[0].clientX;
+  }, { passive: true });
+  lightbox.addEventListener('touchend', (event) => {
+    if (touchX == null) return;
+    const delta = event.changedTouches[0].clientX - touchX;
+    touchX = null;
+    if (Math.abs(delta) < 40) return;
+    showSlide(lbProject, lbIndex + (delta < 0 ? 1 : -1));
+  }, { passive: true });
 
   fetch('content.json')
     .then(r => r.json())
@@ -588,7 +732,47 @@
         </div>
       `).join('');
 
-      // Projects
+      // Project profiles
+      const portfolio = c.portfolio;
+      document.getElementById('portfolioEyebrow').textContent = portfolio.eyebrow;
+      document.getElementById('portfolioHeadline').textContent = portfolio.headline;
+      projectGalleries.length = 0;
+      document.getElementById('projectList').innerHTML = portfolio.items.map((item, i) => {
+        const slides = [{ src: item.cover.src, alt: item.cover.alt }, ...item.gallery];
+        projectGalleries.push({ slides, note: item.caption || '' });
+        const specs = item.specs.map(spec => `<li>${esc(spec)}</li>`).join('');
+        const thumbs = item.gallery.map((image, imageIndex) => `
+          <li>
+            <button type="button" data-project="${i}" data-index="${imageIndex + 1}" aria-label="${esc(image.alt)}">
+              <img src="${esc(image.src)}" alt="" loading="lazy" decoding="async" width="1920" height="1080">
+            </button>
+          </li>
+        `).join('');
+        const note = item.caption ? `<p class="project-note">${esc(item.caption)}</p>` : '';
+        return `
+          <article class="project-card">
+            <button type="button" class="project-cover" data-project="${i}" data-index="0" aria-label="View images of ${esc(item.name)}">
+              <img src="${esc(item.cover.src)}" alt="${esc(item.cover.alt)}" loading="lazy" decoding="async" width="${Number(item.cover.width) || 1920}" height="${Number(item.cover.height) || 1080}">
+            </button>
+            <div class="project-body">
+              <p class="project-status">${esc(item.status)}</p>
+              <h3>${esc(item.name)}</h3>
+              <p class="project-location">${esc(item.location)}</p>
+              <ul class="project-specs">${specs}</ul>
+              <p class="project-desc">${esc(item.description)}</p>
+              ${note}
+              <ul class="project-thumbs">${thumbs}</ul>
+            </div>
+          </article>
+        `;
+      }).join('');
+      document.getElementById('projectList').addEventListener('click', (event) => {
+        const button = event.target.closest('[data-project]');
+        if (!button) return;
+        openLightbox(Number(button.dataset.project), Number(button.dataset.index));
+      });
+
+      // Neighborhood photos
       document.getElementById('projectsEyebrow').textContent = c.projects.eyebrow;
       document.getElementById('projectsHeadline').textContent = c.projects.headline;
       document.getElementById('exploreGrid').innerHTML = c.projects.items.map(p => `
