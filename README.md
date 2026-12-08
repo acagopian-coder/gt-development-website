@@ -23,7 +23,7 @@ Change copy or photos in either of these ways. Both write the same file.
 1. **Decap CMS.** On the deployed site, open `/admin`, sign in with a Netlify Identity user, open **GT Development Website Content**, edit the form, and publish.
 2. **Git.** Edit `content.json` directly. Put new photos in `images/` and point the image fields at those paths. Push to `main`.
 
-The contact block is a Netlify Form named `contact`. Its headline and subheading come from `contact.headline` and `contact.sub` in `content.json` (or the Contact fields in `/admin`). The form itself is static HTML in `index.html` so Netlify can detect it at deploy time. A successful submission opens `/thank-you`. There is no public email address on the site.
+The contact block is a Netlify Form named `contact`. Its headline and subheading come from `contact.headline` and `contact.sub` in `content.json` (or the Contact fields in `/admin`). The form itself is static HTML in `index.html` so Netlify can detect it at deploy time. A successful submission opens `/thank-you.html`. There is no public email address on the site.
 
 CMS sections: Hero, Stats, Origin, Who We Are, Discover, The Process, Projects, Capital Stack, Partners, Who We Serve, FAQ, Contact, and Footer.
 
