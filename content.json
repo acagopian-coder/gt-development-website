@@ -31,26 +31,10 @@
       }
     ]
   },
-  "founders": {
-    "eyebrow": "Founders",
-    "headline": "Who's behind it.",
-    "people": [
-      {
-        "name": "Alexis Agopian",
-        "role": "Co-Founder",
-        "bio": "Mini bio pending — background, prior ventures, and role at GT Development go here."
-      },
-      {
-        "name": "Flavio Faillace",
-        "role": "Co-Founder",
-        "bio": "Mini bio pending — background, prior ventures, and role at GT Development go here."
-      }
-    ]
-  },
   "origin": {
     "eyebrow": "Origin",
     "headline": "An obsession with cars brought us together.",
-    "paragraph1": "Alexis and Flavio met through the same thing that's driven both of them for decades — an obsession with cars, racing, and the pursuit of perfection down to the smallest detail. It's a world where nothing is left to chance: every line, every tolerance, every component considered on purpose.",
+    "paragraph1": "We met through the same thing that's driven both of us for decades — an obsession with cars, racing, and the pursuit of perfection down to the smallest detail. It's a world where nothing is left to chance: every line, every tolerance, every component considered on purpose.",
     "pullQuote": "After years running separate businesses, that shared standard was reason enough to build something together.",
     "paragraph2": "GT Development is what happens when that obsession leaves the garage. The same discipline that goes into perfecting a car — precision, craftsmanship, zero tolerance for shortcuts — is what we bring to every home we design and build."
   },

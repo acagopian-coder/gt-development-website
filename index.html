@@ -4,6 +4,39 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>GT Development — Ground-Up Luxury, South Florida</title>
+<meta name="description" content="GT Development acquires, designs, and builds single-family residences across South Florida's best and most proven submarkets.">
+<link rel="canonical" href="https://gtdevelopment.us/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GT Development">
+<meta property="og:title" content="GT Development — Ground-Up Luxury, South Florida">
+<meta property="og:description" content="GT Development acquires, designs, and builds single-family residences across South Florida's best and most proven submarkets.">
+<meta property="og:url" content="https://gtdevelopment.us/">
+<meta property="og:image" content="https://gtdevelopment.us/images/hero-mansion.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GT Development — Ground-Up Luxury, South Florida">
+<meta name="twitter:description" content="GT Development acquires, designs, and builds single-family residences across South Florida's best and most proven submarkets.">
+<meta name="twitter:image" content="https://gtdevelopment.us/images/hero-mansion.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "GT Development",
+  "url": "https://gtdevelopment.us/",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1085 NW 62nd St",
+    "addressLocality": "Miami",
+    "addressRegion": "FL",
+    "postalCode": "33150",
+    "addressCountry": "US"
+  },
+  "parentOrganization": {
+    "@type": "Organization",
+    "name": "GT Group"
+  }
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -210,19 +243,6 @@
   }
   .partners-note{font-size:0.8rem;color:var(--concrete);font-style:italic;margin-top:2rem;max-width:36rem;}
 
-  .founders{background:var(--paper);padding:7rem 0;border-top:1px solid var(--concrete-line);border-bottom:1px solid var(--concrete-line);}
-  .founders-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;margin-top:3rem;}
-  .founder-card{background:var(--ivory);border:1px solid var(--concrete-line);padding:2.5rem;}
-  .founder-photo{
-    width:64px;height:64px;border-radius:50%;
-    background:linear-gradient(150deg,#8a9584,#3e5749);
-    background-size:cover;background-position:center;
-    margin-bottom:1.4rem;
-  }
-  .founder-card h3{font-size:1.4rem;font-weight:400;margin-bottom:.3rem;}
-  .founder-card .role{font-family:'IBM Plex Mono',monospace;font-size:0.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--bronze);margin-bottom:1.2rem;display:block;}
-  .founder-card p.bio{font-size:0.92rem;line-height:1.65;color:var(--charcoal-2);}
-
   .audience{padding:7rem 0;}
   .aud-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem;margin-top:3rem;}
   .aud-card{border:1px solid var(--concrete-line);padding:2.2rem 1.8rem;transition:transform .25s ease, box-shadow .25s ease;}
@@ -277,7 +297,6 @@
     .phase{border-right:none;border-bottom:1px solid var(--concrete-line);padding-bottom:1.5rem;}
     .explore-grid{grid-template-columns:1fr;}
     .partners-grid{grid-template-columns:1fr 1fr;}
-    .founders-grid{grid-template-columns:1fr;}
     .aud-grid{grid-template-columns:1fr;}
     .contact-grid{grid-template-columns:1fr;}
   }
@@ -293,7 +312,6 @@
       <li><a href="#projects">Projects</a></li>
       <li><a href="#partners">Partners</a></li>
       <li><a href="#capital">Capital</a></li>
-      <li><a href="#founders">Founders</a></li>
       <li><a href="#audience">Who We Serve</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -389,16 +407,6 @@
   </div>
 </section>
 
-<section class="founders" id="founders">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow" id="foundersEyebrow">Founders</p>
-      <h2 id="foundersHeadline">Who's behind it.</h2>
-    </div>
-    <div class="founders-grid" id="foundersGrid"></div>
-  </div>
-</section>
-
 <section class="audience" id="audience">
   <div class="wrap">
     <div class="section-head">
@@ -426,7 +434,7 @@
         <h2 id="contactHeadline">Let's talk about the next lot.</h2>
         <p id="contactSub">Whether you're bringing capital, buying the finished home, or building it with us — start here.</p>
         <div style="display:flex;gap:1rem;flex-wrap:wrap;">
-          <a href="#" id="contactEmail" class="btn solid">info@gtdevelopment.com</a>
+          <a href="#" id="contactEmail" class="btn solid"></a>
         </div>
       </div>
       <div>
@@ -533,18 +541,6 @@
         </div>
       `).join('');
       document.getElementById('partnersNote').textContent = c.partners.note;
-
-      // Founders
-      document.getElementById('foundersEyebrow').textContent = c.founders.eyebrow;
-      document.getElementById('foundersHeadline').textContent = c.founders.headline;
-      document.getElementById('foundersGrid').innerHTML = c.founders.people.map(p => `
-        <div class="founder-card">
-          <div class="founder-photo" style="${p.photo ? `background-image:url('${p.photo}')` : ''}"></div>
-          <h3>${p.name}</h3>
-          <span class="role">${p.role}</span>
-          <p class="bio">${p.bio}</p>
-        </div>
-      `).join('');
 
       // Audience
       document.getElementById('audienceEyebrow').textContent = c.audience.eyebrow;
