@@ -2,7 +2,6 @@
   "contact": {
     "headline": "Let's talk about the next lot.",
     "sub": "Whether you're bringing capital, buying the finished home, or building it with us — start here.",
-    "email": "info@gtdevelopment.us",
     "headquarters": "1085 NW 62nd St, Miami, FL 33150",
     "markets": "South Florida's Best & Proven",
     "parentCompany": "GT Group"
@@ -31,26 +30,10 @@
       }
     ]
   },
-  "founders": {
-    "eyebrow": "Founders",
-    "headline": "Who's behind it.",
-    "people": [
-      {
-        "name": "Alexis Agopian",
-        "role": "Co-Founder",
-        "bio": "Mini bio pending — background, prior ventures, and role at GT Development go here."
-      },
-      {
-        "name": "Flavio Faillace",
-        "role": "Co-Founder",
-        "bio": "Mini bio pending — background, prior ventures, and role at GT Development go here."
-      }
-    ]
-  },
   "origin": {
     "eyebrow": "Origin",
     "headline": "An obsession with cars brought us together.",
-    "paragraph1": "Alexis and Flavio met through the same thing that's driven both of them for decades — an obsession with cars, racing, and the pursuit of perfection down to the smallest detail. It's a world where nothing is left to chance: every line, every tolerance, every component considered on purpose.",
+    "paragraph1": "We met through the same thing that's driven both of us for decades — an obsession with cars, racing, and the pursuit of perfection down to the smallest detail. It's a world where nothing is left to chance: every line, every tolerance, every component considered on purpose.",
     "pullQuote": "After years running separate businesses, that shared standard was reason enough to build something together.",
     "paragraph2": "GT Development is what happens when that obsession leaves the garage. The same discipline that goes into perfecting a car — precision, craftsmanship, zero tolerance for shortcuts — is what we bring to every home we design and build."
   },
@@ -189,6 +172,96 @@
       {
         "question": "Is GT Development related to GT Private Lending?",
         "answer": "Both are part of GT Group. When GT Private Lending finances a GT Development project, it's on the same terms it would offer any outside borrower, disclosed as a related-party transaction."
+      }
+    ]
+  },
+  "portfolio": {
+    "eyebrow": "Projects",
+    "headline": "Selected projects.",
+    "items": [
+      {
+        "name": "Islamorada Residence",
+        "location": "Plantation Key, Islamorada, FL",
+        "specs": [
+          "5,559 SF under A/C",
+          "5 bedrooms",
+          "5.5 baths",
+          "waterfront (canal)"
+        ],
+        "description": "A three-level modern waterfront residence on Plantation Key, designed for indoor-outdoor living with expansive covered terraces and canal views.",
+        "cover": {
+          "src": "images/projects/islamorada/00-cover.jpg",
+          "alt": "Islamorada Residence, front of the house at dusk",
+          "width": 1448,
+          "height": 1086
+        },
+        "gallery": [
+          {
+            "src": "images/projects/islamorada/01-exterior-canal-view.jpg",
+            "alt": "Islamorada Residence viewed from the canal"
+          },
+          {
+            "src": "images/projects/islamorada/02-exterior-canal-view-aerial.jpg",
+            "alt": "Aerial view of the Islamorada Residence along the canal"
+          },
+          {
+            "src": "images/projects/islamorada/03-exterior-front-elevation.jpg",
+            "alt": "Front elevation of the Islamorada Residence"
+          },
+          {
+            "src": "images/projects/islamorada/04-exterior-sw-corner.jpg",
+            "alt": "Southwest corner of the Islamorada Residence"
+          },
+          {
+            "src": "images/projects/islamorada/05-interior-level2-great-room.jpg",
+            "alt": "Second-level great room of the Islamorada Residence"
+          },
+          {
+            "src": "images/projects/islamorada/06-interior-level2-kitchen.jpg",
+            "alt": "Second-level kitchen of the Islamorada Residence"
+          }
+        ]
+      },
+      {
+        "name": "Allen Avenue",
+        "location": "Delray Beach, FL",
+        "specs": [
+          "7 three-story luxury single-family homes",
+          "4,944 SF under A/C each",
+          "5 bedrooms",
+          "pool",
+          "elevator",
+          "outdoor kitchen"
+        ],
+        "description": "Seven new three-story luxury homes on Allen Avenue in Delray Beach, built in two phases, featuring rooftop terraces, private pools and elevator access.",
+        "cover": {
+          "src": "images/projects/allen-avenue/01-exterior-front-dusk.jpg",
+          "alt": "Allen Avenue home, front elevation at dusk",
+          "width": 1920,
+          "height": 1080
+        },
+        "gallery": [
+          {
+            "src": "images/projects/allen-avenue/02-exterior-front.jpg",
+            "alt": "Front of an Allen Avenue home"
+          },
+          {
+            "src": "images/projects/allen-avenue/03-exterior-rear-pool.jpg",
+            "alt": "Rear pool of an Allen Avenue home"
+          },
+          {
+            "src": "images/projects/allen-avenue/04-exterior-street-view.jpg",
+            "alt": "Street view of the Allen Avenue homes"
+          },
+          {
+            "src": "images/projects/allen-avenue/05-interior-living-kitchen.jpg",
+            "alt": "Living area and kitchen of an Allen Avenue home"
+          },
+          {
+            "src": "images/projects/allen-avenue/06-terrace-sunset.jpg",
+            "alt": "Rooftop terrace of an Allen Avenue home at sunset"
+          }
+        ]
       }
     ]
   },

@@ -4,6 +4,39 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>GT Development — Ground-Up Luxury, South Florida</title>
+<meta name="description" content="GT Development acquires, designs, and builds single-family residences across South Florida's best and most proven submarkets.">
+<link rel="canonical" href="https://gtdevelopment.us/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GT Development">
+<meta property="og:title" content="GT Development — Ground-Up Luxury, South Florida">
+<meta property="og:description" content="GT Development acquires, designs, and builds single-family residences across South Florida's best and most proven submarkets.">
+<meta property="og:url" content="https://gtdevelopment.us/">
+<meta property="og:image" content="https://gtdevelopment.us/images/hero-mansion.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GT Development — Ground-Up Luxury, South Florida">
+<meta name="twitter:description" content="GT Development acquires, designs, and builds single-family residences across South Florida's best and most proven submarkets.">
+<meta name="twitter:image" content="https://gtdevelopment.us/images/hero-mansion.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "GT Development",
+  "url": "https://gtdevelopment.us/",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1085 NW 62nd St",
+    "addressLocality": "Miami",
+    "addressRegion": "FL",
+    "postalCode": "33150",
+    "addressCountry": "US"
+  },
+  "parentOrganization": {
+    "@type": "Organization",
+    "name": "GT Group"
+  }
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -173,6 +206,62 @@
   .phase p{font-size:0.85rem;line-height:1.55;color:var(--charcoal-2);}
   .phase p a{color:var(--verde);border-bottom:1px solid var(--verde);}
 
+  .portfolio{padding:7rem 0;border-bottom:1px solid var(--concrete-line);}
+  .project-list{display:flex;flex-direction:column;gap:2.5rem;}
+  .project-card{
+    display:grid;grid-template-columns:1.15fr 0.85fr;
+    border:1px solid var(--concrete-line);background:var(--ivory);
+  }
+  .project-cover{
+    display:block;padding:0;border:0;background:var(--charcoal);
+    cursor:pointer;width:100%;height:100%;
+  }
+  .project-cover img{width:100%;height:100%;object-fit:cover;aspect-ratio:16/10;display:block;}
+  .project-body{padding:2rem 1.8rem 1.6rem;}
+  .project-body h3{font-family:'Fraunces',serif;font-size:clamp(1.7rem,2.4vw,2.2rem);font-weight:300;margin:0 0 .4rem;}
+  .project-location{
+    font-family:'IBM Plex Mono',monospace;font-size:0.68rem;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--charcoal-2);margin-bottom:1.1rem;
+  }
+  .project-specs{list-style:none;display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:1.15rem;}
+  .project-specs li{
+    font-family:'IBM Plex Mono',monospace;font-size:0.66rem;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--charcoal-2);border:1px solid var(--concrete-line);padding:.4rem .55rem;
+  }
+  .project-desc{font-size:0.95rem;line-height:1.65;color:var(--charcoal-2);}
+  .project-thumbs{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:.45rem;margin-top:1.25rem;}
+  .project-thumbs button{
+    display:block;width:100%;padding:0;border:0;background:var(--charcoal);cursor:pointer;
+  }
+  .project-thumbs img{width:100%;height:84px;object-fit:cover;display:block;}
+  .project-cover:focus-visible,
+  .project-thumbs button:focus-visible{outline:2px solid var(--bronze);outline-offset:3px;}
+
+  #lightbox{
+    width:min(1080px, calc(100vw - 1.5rem));
+    max-height:calc(100vh - 1.5rem);
+    border:none;padding:1rem 1rem 1.25rem;
+    background:var(--charcoal);color:var(--ivory);
+  }
+  #lightbox::backdrop{background:rgba(20,18,14,0.78);}
+  #lightbox img{width:100%;max-height:calc(100vh - 10rem);object-fit:contain;display:block;background:#111;}
+  .lb-top,.lb-nav{display:flex;align-items:center;justify-content:space-between;gap:.75rem;}
+  .lb-top{margin-bottom:.75rem;}
+  .lb-nav{margin-top:.75rem;}
+  .lb-count,.lb-caption{
+    font-family:'IBM Plex Mono',monospace;font-size:0.68rem;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--concrete);
+  }
+  .lb-caption{margin-top:.7rem;color:var(--ivory);letter-spacing:.04em;text-transform:none;font-family:'Inter',sans-serif;font-size:0.9rem;line-height:1.45;}
+  .lb-btn{
+    min-width:44px;min-height:44px;padding:0 .9rem;
+    border:1px solid rgba(244,241,232,0.45);background:transparent;color:var(--ivory);
+    font-family:'IBM Plex Mono',monospace;font-size:0.68rem;letter-spacing:.08em;text-transform:uppercase;
+    cursor:pointer;
+  }
+  .lb-btn:hover{border-color:var(--bronze-bright);color:var(--bronze-bright);}
+  .lb-btn:focus-visible{outline:2px solid var(--bronze-bright);outline-offset:3px;}
+
   .explore{padding:7rem 0;}
   .explore-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5px;margin-top:3rem;background:var(--concrete-line);}
   .explore-card{position:relative;height:340px;overflow:hidden;background:var(--charcoal);display:flex;align-items:flex-end;padding:2rem;}
@@ -210,19 +299,6 @@
   }
   .partners-note{font-size:0.8rem;color:var(--concrete);font-style:italic;margin-top:2rem;max-width:36rem;}
 
-  .founders{background:var(--paper);padding:7rem 0;border-top:1px solid var(--concrete-line);border-bottom:1px solid var(--concrete-line);}
-  .founders-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;margin-top:3rem;}
-  .founder-card{background:var(--ivory);border:1px solid var(--concrete-line);padding:2.5rem;}
-  .founder-photo{
-    width:64px;height:64px;border-radius:50%;
-    background:linear-gradient(150deg,#8a9584,#3e5749);
-    background-size:cover;background-position:center;
-    margin-bottom:1.4rem;
-  }
-  .founder-card h3{font-size:1.4rem;font-weight:400;margin-bottom:.3rem;}
-  .founder-card .role{font-family:'IBM Plex Mono',monospace;font-size:0.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--bronze);margin-bottom:1.2rem;display:block;}
-  .founder-card p.bio{font-size:0.92rem;line-height:1.65;color:var(--charcoal-2);}
-
   .audience{padding:7rem 0;}
   .aud-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem;margin-top:3rem;}
   .aud-card{border:1px solid var(--concrete-line);padding:2.2rem 1.8rem;transition:transform .25s ease, box-shadow .25s ease;}
@@ -252,6 +328,42 @@
   .contact-detail{margin-bottom:1.2rem;}
   .contact-detail .k{font-family:'IBM Plex Mono',monospace;font-size:0.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--concrete);}
   .contact-detail .v{font-size:1rem;}
+  .contact-form{display:flex;flex-direction:column;gap:1.15rem;max-width:32rem;}
+  .contact-form label{
+    display:block;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:0.66rem;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--concrete);margin-bottom:.4rem;
+  }
+  .contact-form .optional{
+    letter-spacing:.04em;text-transform:none;
+    font-family:'Inter',sans-serif;font-size:0.75rem;font-weight:300;
+  }
+  .contact-form input,
+  .contact-form select,
+  .contact-form textarea{
+    width:100%;
+    background:transparent;
+    border:none;
+    border-bottom:1px solid var(--concrete-line);
+    color:var(--charcoal);
+    font-family:'Inter',sans-serif;
+    font-size:1rem;font-weight:300;
+    padding:.6rem 0 .7rem;
+    border-radius:0;
+  }
+  .contact-form textarea{min-height:8rem;line-height:1.55;resize:vertical;}
+  .contact-form input:focus,
+  .contact-form select:focus,
+  .contact-form textarea:focus{
+    outline:2px solid var(--bronze);
+    outline-offset:3px;
+    border-bottom-color:var(--bronze);
+  }
+  .contact-form button{align-self:flex-start;cursor:pointer;margin-top:.35rem;}
+  .form-honeypot{
+    position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;
+  }
   .btn{
     display:inline-flex;align-items:center;gap:.5rem;
     font-family:'IBM Plex Mono',monospace;font-size:0.7rem;letter-spacing:.06em;text-transform:uppercase;
@@ -275,9 +387,10 @@
     .vision-grid{grid-template-columns:1fr;gap:2rem;}
     .phase-row{grid-template-columns:1fr 1fr;}
     .phase{border-right:none;border-bottom:1px solid var(--concrete-line);padding-bottom:1.5rem;}
+    .project-card{grid-template-columns:1fr;}
+    .project-thumbs{grid-template-columns:repeat(2,1fr);}
     .explore-grid{grid-template-columns:1fr;}
     .partners-grid{grid-template-columns:1fr 1fr;}
-    .founders-grid{grid-template-columns:1fr;}
     .aud-grid{grid-template-columns:1fr;}
     .contact-grid{grid-template-columns:1fr;}
   }
@@ -293,7 +406,6 @@
       <li><a href="#projects">Projects</a></li>
       <li><a href="#partners">Partners</a></li>
       <li><a href="#capital">Capital</a></li>
-      <li><a href="#founders">Founders</a></li>
       <li><a href="#audience">Who We Serve</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -357,7 +469,17 @@
   </div>
 </section>
 
-<section class="explore" id="projects">
+<section class="portfolio" id="projects">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow" id="portfolioEyebrow">Projects</p>
+      <h2 id="portfolioHeadline">Selected projects.</h2>
+    </div>
+    <div class="project-list" id="projectList"></div>
+  </div>
+</section>
+
+<section class="explore" id="locations">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow" id="projectsEyebrow">Projects</p>
@@ -389,16 +511,6 @@
   </div>
 </section>
 
-<section class="founders" id="founders">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow" id="foundersEyebrow">Founders</p>
-      <h2 id="foundersHeadline">Who's behind it.</h2>
-    </div>
-    <div class="founders-grid" id="foundersGrid"></div>
-  </div>
-</section>
-
 <section class="audience" id="audience">
   <div class="wrap">
     <div class="section-head">
@@ -425,9 +537,48 @@
       <div>
         <h2 id="contactHeadline">Let's talk about the next lot.</h2>
         <p id="contactSub">Whether you're bringing capital, buying the finished home, or building it with us — start here.</p>
-        <div style="display:flex;gap:1rem;flex-wrap:wrap;">
-          <a href="#" id="contactEmail" class="btn solid">info@gtdevelopment.com</a>
-        </div>
+        <form
+          name="contact"
+          method="POST"
+          action="/thank-you.html"
+          data-netlify="true"
+          netlify-honeypot="bot-field"
+          class="contact-form"
+          aria-labelledby="contactHeadline"
+        >
+          <input type="hidden" name="form-name" value="contact">
+          <div class="form-honeypot" hidden>
+            <label for="bot-field">Don’t fill this out if you’re human</label>
+            <input id="bot-field" name="bot-field" tabindex="-1" autocomplete="off">
+          </div>
+          <div>
+            <label for="contact-name">Name</label>
+            <input id="contact-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div>
+            <label for="contact-email">Email</label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div>
+            <label for="contact-phone">Phone <span class="optional">(optional)</span></label>
+            <input id="contact-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+          </div>
+          <div>
+            <label for="contact-interest">Interest</label>
+            <select id="contact-interest" name="interest" required>
+              <option value="" selected disabled>Select one</option>
+              <option>Buying a home</option>
+              <option>Land or lot</option>
+              <option>Partnership</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div>
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn solid">Send</button>
+        </form>
       </div>
       <div>
         <div class="contact-detail"><div class="k">Headquarters</div><div class="v" id="contactHQ">1085 NW 62nd St, Miami, FL 33150</div></div>
@@ -442,6 +593,19 @@
   </div>
 </section>
 
+<dialog id="lightbox" aria-labelledby="lbCaption">
+  <div class="lb-top">
+    <p class="lb-count" id="lbCount"></p>
+    <button type="button" class="lb-btn" id="lbClose">Close</button>
+  </div>
+  <img id="lbImage" alt="">
+  <p class="lb-caption" id="lbCaption"></p>
+  <div class="lb-nav">
+    <button type="button" class="lb-btn" id="lbPrev">Previous</button>
+    <button type="button" class="lb-btn" id="lbNext">Next</button>
+  </div>
+</dialog>
+
 <script>
   // Scroll behavior for header
   const header = document.getElementById('siteHeader');
@@ -455,6 +619,59 @@
     if (!str) return '';
     return str.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
   }
+
+  function esc(str) {
+    return String(str ?? '').replace(/[&<>"']/g, ch => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    }[ch]));
+  }
+
+  const projectGalleries = [];
+  const lightbox = document.getElementById('lightbox');
+  const lbImage = document.getElementById('lbImage');
+  const lbCaption = document.getElementById('lbCaption');
+  const lbCount = document.getElementById('lbCount');
+  let lbProject = 0;
+  let lbIndex = 0;
+
+  function showSlide(projectIndex, slideIndex) {
+    const gallery = projectGalleries[projectIndex];
+    if (!gallery || !gallery.slides.length) return;
+    const count = gallery.slides.length;
+    lbProject = projectIndex;
+    lbIndex = (slideIndex + count) % count;
+    const slide = gallery.slides[lbIndex];
+    lbImage.src = slide.src;
+    lbImage.alt = slide.alt;
+    lbCaption.textContent = slide.alt;
+    lbCount.textContent = `${lbIndex + 1} / ${count}`;
+  }
+
+  function openLightbox(projectIndex, slideIndex) {
+    showSlide(projectIndex, slideIndex);
+    if (!lightbox.open) lightbox.showModal();
+    document.getElementById('lbClose').focus();
+  }
+
+  document.getElementById('lbClose').addEventListener('click', () => lightbox.close());
+  document.getElementById('lbPrev').addEventListener('click', () => showSlide(lbProject, lbIndex - 1));
+  document.getElementById('lbNext').addEventListener('click', () => showSlide(lbProject, lbIndex + 1));
+  document.addEventListener('keydown', (event) => {
+    if (!lightbox.open) return;
+    if (event.key === 'ArrowLeft') { event.preventDefault(); showSlide(lbProject, lbIndex - 1); }
+    if (event.key === 'ArrowRight') { event.preventDefault(); showSlide(lbProject, lbIndex + 1); }
+  });
+  let touchX = null;
+  lightbox.addEventListener('touchstart', (event) => {
+    touchX = event.changedTouches[0].clientX;
+  }, { passive: true });
+  lightbox.addEventListener('touchend', (event) => {
+    if (touchX == null) return;
+    const delta = event.changedTouches[0].clientX - touchX;
+    touchX = null;
+    if (Math.abs(delta) < 40) return;
+    showSlide(lbProject, lbIndex + (delta < 0 ? 1 : -1));
+  }, { passive: true });
 
   fetch('content.json')
     .then(r => r.json())
@@ -505,7 +722,44 @@
         </div>
       `).join('');
 
-      // Projects
+      // Project profiles
+      const portfolio = c.portfolio;
+      document.getElementById('portfolioEyebrow').textContent = portfolio.eyebrow;
+      document.getElementById('portfolioHeadline').textContent = portfolio.headline;
+      projectGalleries.length = 0;
+      document.getElementById('projectList').innerHTML = portfolio.items.map((item, i) => {
+        const slides = [{ src: item.cover.src, alt: item.cover.alt }, ...item.gallery];
+        projectGalleries.push({ slides });
+        const specs = item.specs.map(spec => `<li>${esc(spec)}</li>`).join('');
+        const thumbs = item.gallery.map((image, imageIndex) => `
+          <li>
+            <button type="button" data-project="${i}" data-index="${imageIndex + 1}" aria-label="${esc(image.alt)}">
+              <img src="${esc(image.src)}" alt="" loading="lazy" decoding="async" width="1920" height="1080">
+            </button>
+          </li>
+        `).join('');
+        return `
+          <article class="project-card">
+            <button type="button" class="project-cover" data-project="${i}" data-index="0" aria-label="View images of ${esc(item.name)}">
+              <img src="${esc(item.cover.src)}" alt="${esc(item.cover.alt)}" loading="lazy" decoding="async" width="${Number(item.cover.width) || 1920}" height="${Number(item.cover.height) || 1080}">
+            </button>
+            <div class="project-body">
+              <h3>${esc(item.name)}</h3>
+              <p class="project-location">${esc(item.location)}</p>
+              <ul class="project-specs">${specs}</ul>
+              <p class="project-desc">${esc(item.description)}</p>
+              <ul class="project-thumbs">${thumbs}</ul>
+            </div>
+          </article>
+        `;
+      }).join('');
+      document.getElementById('projectList').addEventListener('click', (event) => {
+        const button = event.target.closest('[data-project]');
+        if (!button) return;
+        openLightbox(Number(button.dataset.project), Number(button.dataset.index));
+      });
+
+      // Neighborhood photos
       document.getElementById('projectsEyebrow').textContent = c.projects.eyebrow;
       document.getElementById('projectsHeadline').textContent = c.projects.headline;
       document.getElementById('exploreGrid').innerHTML = c.projects.items.map(p => `
@@ -533,18 +787,6 @@
         </div>
       `).join('');
       document.getElementById('partnersNote').textContent = c.partners.note;
-
-      // Founders
-      document.getElementById('foundersEyebrow').textContent = c.founders.eyebrow;
-      document.getElementById('foundersHeadline').textContent = c.founders.headline;
-      document.getElementById('foundersGrid').innerHTML = c.founders.people.map(p => `
-        <div class="founder-card">
-          <div class="founder-photo" style="${p.photo ? `background-image:url('${p.photo}')` : ''}"></div>
-          <h3>${p.name}</h3>
-          <span class="role">${p.role}</span>
-          <p class="bio">${p.bio}</p>
-        </div>
-      `).join('');
 
       // Audience
       document.getElementById('audienceEyebrow').textContent = c.audience.eyebrow;
@@ -579,8 +821,6 @@
       // Contact
       document.getElementById('contactHeadline').textContent = c.contact.headline;
       document.getElementById('contactSub').textContent = c.contact.sub;
-      document.getElementById('contactEmail').textContent = c.contact.email;
-      document.getElementById('contactEmail').href = `mailto:${c.contact.email}`;
       document.getElementById('contactHQ').textContent = c.contact.headquarters;
       document.getElementById('contactMarkets').textContent = c.contact.markets;
       document.getElementById('contactParent').textContent = c.contact.parentCompany;

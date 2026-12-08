@@ -74,12 +74,44 @@ collections:
                   - {label: "Description", name: "description", widget: "text", hint: "To add a link, use: [Link Text](https://url.com)"}
 
           - label: "Projects"
+            name: "portfolio"
+            widget: "object"
+            fields:
+              - {label: "Eyebrow", name: "eyebrow", widget: "string"}
+              - {label: "Headline", name: "headline", widget: "string"}
+              - label: "Projects"
+                name: "items"
+                widget: "list"
+                fields:
+                  - {label: "Name", name: "name", widget: "string"}
+                  - {label: "Location", name: "location", widget: "string"}
+                  - label: "Key specs"
+                    name: "specs"
+                    widget: "list"
+                    field: {label: "Spec", name: "spec", widget: "string"}
+                  - {label: "Description", name: "description", widget: "text"}
+                  - label: "Cover image"
+                    name: "cover"
+                    widget: "object"
+                    fields:
+                      - {label: "Image", name: "src", widget: "image"}
+                      - {label: "Alt text", name: "alt", widget: "string"}
+                      - {label: "Width", name: "width", widget: "number", required: false}
+                      - {label: "Height", name: "height", widget: "number", required: false}
+                  - label: "Gallery"
+                    name: "gallery"
+                    widget: "list"
+                    fields:
+                      - {label: "Image", name: "src", widget: "image"}
+                      - {label: "Alt text", name: "alt", widget: "string"}
+
+          - label: "Where We're Building"
             name: "projects"
             widget: "object"
             fields:
               - {label: "Eyebrow", name: "eyebrow", widget: "string"}
               - {label: "Headline", name: "headline", widget: "string"}
-              - label: "Project Locations"
+              - label: "Locations"
                 name: "items"
                 widget: "list"
                 fields:
@@ -120,21 +152,6 @@ collections:
                       - {label: "Subtitle", name: "sub", widget: "string"}
               - {label: "Note", name: "note", widget: "text"}
 
-          - label: "Founders"
-            name: "founders"
-            widget: "object"
-            fields:
-              - {label: "Eyebrow", name: "eyebrow", widget: "string"}
-              - {label: "Headline", name: "headline", widget: "string"}
-              - label: "People"
-                name: "people"
-                widget: "list"
-                fields:
-                  - {label: "Name", name: "name", widget: "string"}
-                  - {label: "Role", name: "role", widget: "string"}
-                  - {label: "Bio", name: "bio", widget: "text"}
-                  - {label: "Photo", name: "photo", widget: "image", required: false}
-
           - label: "Who We Serve"
             name: "audience"
             widget: "object"
@@ -169,7 +186,6 @@ collections:
             fields:
               - {label: "Headline", name: "headline", widget: "string"}
               - {label: "Subheading", name: "sub", widget: "text"}
-              - {label: "Email", name: "email", widget: "string"}
               - {label: "Headquarters", name: "headquarters", widget: "string"}
               - {label: "Markets", name: "markets", widget: "string"}
               - {label: "Parent Company", name: "parentCompany", widget: "string"}
