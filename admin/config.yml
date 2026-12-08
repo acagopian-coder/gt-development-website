@@ -154,7 +154,6 @@ collections:
             fields:
               - {label: "Headline", name: "headline", widget: "string"}
               - {label: "Subheading", name: "sub", widget: "text"}
-              - {label: "Email", name: "email", widget: "string"}
               - {label: "Headquarters", name: "headquarters", widget: "string"}
               - {label: "Markets", name: "markets", widget: "string"}
               - {label: "Parent Company", name: "parentCompany", widget: "string"}

@@ -7,7 +7,8 @@ Marketing site for GT Development. It is static HTML, CSS, and JavaScript, with 
 | File | Role |
 | --- | --- |
 | `index.html` | Page structure, styles, and the script that renders `content.json` |
-| `content.json` | Editable text and image paths. This is the only place the contact email is defined (`contact.email`). |
+| `content.json` | Editable text and image paths, including the contact form headline and subheading |
+| `thank-you.html` | Page shown after the contact form is submitted. It is marked `noindex`. |
 | `images/` | Photos referenced by `content.json` |
 | `admin/` | [Decap CMS](https://decapcms.org/) at `/admin` (`admin/index.html` loads the CMS; `admin/config.yml` defines the fields) |
 | `favicon.svg` | Site icon |
@@ -22,7 +23,7 @@ Change copy or photos in either of these ways. Both write the same file.
 1. **Decap CMS.** On the deployed site, open `/admin`, sign in with a Netlify Identity user, open **GT Development Website Content**, edit the form, and publish.
 2. **Git.** Edit `content.json` directly. Put new photos in `images/` and point the image fields at those paths. Push to `main`.
 
-The contact email lives only in `contact.email`. The page reads that value when it loads and uses it as the contact button label and the `mailto:` link. Change the address there (or in the Contact fields in `/admin`). Do not hardcode it in `index.html`.
+The contact block is a Netlify Form named `contact`. Its headline and subheading come from `contact.headline` and `contact.sub` in `content.json` (or the Contact fields in `/admin`). The form itself is static HTML in `index.html` so Netlify can detect it at deploy time. A successful submission opens `/thank-you`. There is no public email address on the site.
 
 CMS sections: Hero, Stats, Origin, Who We Are, Discover, The Process, Projects, Capital Stack, Partners, Who We Serve, FAQ, Contact, and Footer.
 
