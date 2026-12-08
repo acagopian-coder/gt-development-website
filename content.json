@@ -182,15 +182,13 @@
       {
         "name": "Islamorada Residence",
         "location": "Plantation Key, Islamorada, FL",
-        "status": "Under Construction",
         "specs": [
           "5,559 SF under A/C",
-          "3 bedrooms",
+          "5 bedrooms",
           "5.5 baths",
           "waterfront (canal)"
         ],
         "description": "A three-level modern waterfront residence on Plantation Key, designed for indoor-outdoor living with expansive covered terraces and canal views.",
-        "caption": "",
         "cover": {
           "src": "images/projects/islamorada/00-cover.jpg",
           "alt": "Islamorada Residence, front of the house at dusk",
@@ -227,7 +225,6 @@
       {
         "name": "Allen Avenue",
         "location": "Delray Beach, FL",
-        "status": "In Development (Planned)",
         "specs": [
           "7 three-story luxury single-family homes",
           "4,944 SF under A/C each",
@@ -237,7 +234,6 @@
           "outdoor kitchen"
         ],
         "description": "Seven new three-story luxury homes on Allen Avenue in Delray Beach, built in two phases, featuring rooftop terraces, private pools and elevator access.",
-        "caption": "Renderings are conceptual.",
         "cover": {
           "src": "images/projects/allen-avenue/01-exterior-front-dusk.jpg",
           "alt": "Allen Avenue home, front elevation at dusk",

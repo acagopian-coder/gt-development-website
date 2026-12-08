@@ -25,7 +25,7 @@ Change copy or photos in either of these ways. Both write the same file.
 
 The contact block is a Netlify Form named `contact`. Its headline and subheading come from `contact.headline` and `contact.sub` in `content.json` (or the Contact fields in `/admin`). The form itself is static HTML in `index.html` so Netlify can detect it at deploy time. A successful submission opens `/thank-you.html`. There is no public email address on the site.
 
-CMS sections: Hero, Stats, Origin, Who We Are, Discover, The Process, Projects, Where We're Building, Capital Stack, Partners, Who We Serve, FAQ, Contact, and Footer. Project profiles (name, location, status, specs, description, cover, and gallery) are the Projects fields. Where We're Building is the neighborhood photo row.
+CMS sections: Hero, Stats, Origin, Who We Are, Discover, The Process, Projects, Where We're Building, Capital Stack, Partners, Who We Serve, FAQ, Contact, and Footer. Project profiles (name, location, specs, description, cover, and gallery) are the Projects fields. Where We're Building is the neighborhood photo row.
 
 Layout, colors, section order, and the SEO tags in `index.html` are not in `content.json`. The meta description, canonical URL, Open Graph and Twitter tags, and Organization JSON-LD are in the document head. The postal address in that JSON-LD is separate from `contact.headquarters`. If the headquarters address changes, update both. The JSON-LD block does not include people, figures, or a track record.
 

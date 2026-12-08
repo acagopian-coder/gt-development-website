@@ -85,13 +85,11 @@ collections:
                 fields:
                   - {label: "Name", name: "name", widget: "string"}
                   - {label: "Location", name: "location", widget: "string"}
-                  - {label: "Status", name: "status", widget: "string"}
                   - label: "Key specs"
                     name: "specs"
                     widget: "list"
                     field: {label: "Spec", name: "spec", widget: "string"}
                   - {label: "Description", name: "description", widget: "text"}
-                  - {label: "Caption", name: "caption", widget: "string", required: false}
                   - label: "Cover image"
                     name: "cover"
                     widget: "object"
